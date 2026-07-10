@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RIBEN Saúde | Consultas e Exames em Niterói</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Clínica de consultas e exames em Niterói. Atendimento rápido, qualidade e respeito ao seu tempo. Agende pelo WhatsApp.">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Schema JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "RIBEN Saúde",
+      "alternateName": "ribensaude",
+      "url": "https://ribensaude.com.br",
+      "logo": "https://ribensaude.com.br/images/logo-riben.webp",
+      "telephone": ["+55 21 3514-8800", "+55 21 99331-8753"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua da Conceição, nº 15",
+        "addressLocality": "Niterói",
+        "addressRegion": "RJ",
+        "postalCode": "24020-085",
+        "addressCountry": "BR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:30",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "07:30",
+          "closes": "12:00"
+        }
+      ],
+      "sameAs": ["https://wa.me/5521993318753"]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-brand">
+                <img alt="Riben Saúde" class="main-logo" src="images/logo-riben.webp">
+            </div>
+            
+            <nav class="header-nav-desktop">
+                <a href="#servicos" class="nav-link">Consultas</a>
+                <span class="nav-divider">|</span>
+                <a href="#servicos" class="nav-link">Exames</a>
+                <span class="nav-divider">|</span>
+                <a href="#servicos" class="nav-link">Avaliação preventiva</a>
+                <span class="nav-divider">|</span>
+                <a href="#sobre" class="nav-link">Quem somos</a>
+                <span class="nav-divider">|</span>
+                <a href="#contato" class="nav-link">Contato</a>
+                <span class="nav-divider">|</span>
+                <a href="#servicos" class="nav-link">Outros serviços</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="tel:+552135148800" class="btn-header-agende">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="btn-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                    </svg>
+                    <span class="btn-text">Agende agora</span>
+                </a>
+                <a href="https://instagram.com/ribensaude" target="_blank" rel="noopener noreferrer" class="header-insta-box desktop-only">
+                    <svg class="insta-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <button class="mobile-toggle" aria-label="Menu" id="mobile-menu-btn">
+                    <div class="hamburger-lines">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-nav-panel">
+            <div class="mobile-menu-header">
+                <img alt="Riben Saúde" class="mobile-menu-logo" src="images/logo-riben.webp">
+                <button class="close-btn" id="mobile-menu-close">&times;</button>
+            </div>
+            <nav class="mobile-links">
+                <a href="#servicos" class="mobile-nav-link">Consultas</a>
+                <a href="#servicos" class="mobile-nav-link">Exames</a>
+                <a href="#servicos" class="mobile-nav-link">Avaliação preventiva</a>
+                <a href="#sobre" class="mobile-nav-link">Quem somos</a>
+                <a href="#contato" class="mobile-nav-link">Contato</a>
+                <a href="#servicos" class="mobile-nav-link">Outros serviços</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg">
+                <img alt="Consultório RIBEN" class="hero-bg-img" src="images/bg-cosultorio2.webp">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <img alt="RIBEN" class="hero-badge-icon" src="images/simbolo-ribben.webp">
+                            <span>RIBEN Saúde</span>
+                        </div>
+                        <h1 class="hero-title">CONSULTAS E EXAMES COM RAPIDEZ, QUALIDADE E RESPEITO AO SEU TEMPO!</h1>
+                        <p class="hero-subtitle">ATENDIMENTO PRESENCIAL NO CENTRO DE NITERÓI</p>
+                        <p class="hero-desc">
+                            A RIBEN Saúde é uma clínica de consultas e exames criada para tornar o cuidado com a saúde mais simples, acessível e humano. Com atendimento médico eficiente, profissionais qualificados e agendamento simples pelo WhatsApp.
+                        </p>
+                        <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="btn-wts">
+                            <img alt="WhatsApp" class="btn-wts-icon" src="images/icone-whatsapp.webp">
+                            Agendar pelo WhatsApp
+                        </a>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">+40</span>
+                                <span class="stat-label">Especialidades</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-num">4,8<span class="stat-star">★</span></span>
+                                <span class="stat-label">Google</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-num">+18k</span>
+                                <span class="stat-label">Pacientes</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-num">32</span>
+                                <span class="stat-label">Anos de experiência</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-img-wrap">
+                        <img alt="Profissional de saúde RIBEN" class="hero-img" src="images/imagem-medica.webp">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section-services bg-cream" id="servicos">
+            <div class="container">
+                <div class="services-header">
+                    <img alt="RIBEN" class="services-header-symbol" src="images/simbolo-ribben.webp">
+                    <div class="services-header-text">
+                        <h2 class="section-title">O que você encontra na RIBEN Saúde</h2>
+                        <p class="section-desc">
+                            Tudo em um só lugar: <strong>consultas, exames e avaliações preventivas</strong> com atendimento simples, próximo, eficiente e um preço justo.
+                        </p>
+                    </div>
+                </div>
+                <div class="services-grid">
+                    <!-- Consultas Card -->
+                    <div class="service-card">
+                        <div class="service-card-header">
+                            <img alt="Estetoscópio" class="service-icon" src="images/icone-estetoscopio.webp">
+                            <h3>Consultas Médicas</h3>
+                        </div>
+                        <p class="service-desc">
+                            Atendimento médico presencial com <strong>profissionais qualificados</strong> em diversas especialidades, garantindo cuidado humanizado e agilidade.
+                        </p>
+                        <ul class="service-list service-list-2col">
+                            <li>Clínica Geral</li>
+                            <li>Cardiologia</li>
+                            <li>Dermatologia</li>
+                            <li>Endocrinologia</li>
+                            <li>Ginecologia</li>
+                            <li>Neurologia</li>
+                            <li>Oftalmologia</li>
+                            <li>Ortopedia</li>
+                            <li>Pediatria</li>
+                            <li>Psiquiatria</li>
+                            <li>Urologia</li>
+                            <li><em>e muitas outras!</em></li>
+                        </ul>
+                        <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="service-cta">
+                            <span class="service-cta-plus">+</span>
+                            <span class="service-cta-text">
+                                <span class="service-cta-top">VEJA TODAS AS OPÇÕES</span>
+                                <span class="service-cta-bottom">E AGENDE UMA CONSULTA</span>
+                            </span>
+                        </a>
+                    </div>
+                    
+                    <!-- Exames Card -->
+                    <div class="service-card">
+                        <div class="service-card-header">
+                            <img alt="Clínica" class="service-icon" src="images/icone-clinica.webp">
+                            <h3>Exames laboratoriais e imagem</h3>
+                        </div>
+                        <p class="service-desc">
+                            Infraestrutura moderna e resultados <strong>confiáveis</strong>, ideais para diagnósticos precisos e acompanhamento de saúde.
+                        </p>
+                        <ul class="service-list">
+                            <li>Hemograma completo</li>
+                            <li>Mamografia digital</li>
+                            <li>Ultrassonografia</li>
+                            <li>Eletrocardiograma (ECG)</li>
+                            <li>Colposcopia</li>
+                            <li><em>e muito mais!</em></li>
+                        </ul>
+                        <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="service-cta">
+                            <span class="service-cta-plus">+</span>
+                            <span class="service-cta-text">
+                                <span class="service-cta-top">VEJA TODAS AS OPÇÕES</span>
+                                <span class="service-cta-bottom">E AGENDE SEU EXAME</span>
+                            </span>
+                        </a>
+                    </div>
+                    
+                    <!-- Programas Card -->
+                    <div class="service-card">
+                        <div class="service-card-header">
+                            <img alt="Agenda" class="service-icon" src="images/icone-agenda.webp">
+                            <h3>Avaliações preventivas</h3>
+                        </div>
+                        <div class="service-desc">
+                            <p>Os programas preventivos foram pensados para <strong>facilitar sua rotina e antecipar cuidados</strong>.</p>
+                            <p>Pacotes completos, com exames essenciais, atendimento ágil e orientação médica.</p>
+                        </div>
+                        <ul class="service-list">
+                            <li>Avaliação preventiva ESSENCIAL</li>
+                            <li>Avaliação preventiva COMPLETA</li>
+                            <li>Avaliação preventiva AVANÇADA</li>
+                        </ul>
+                        <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="service-cta">
+                            <span class="service-cta-plus">+</span>
+                            <span class="service-cta-text">
+                                <span class="service-cta-top">VEJA TODAS AS OPÇÕES</span>
+                                <span class="service-cta-bottom">E CONHEÇA AS AVALIAÇÕES</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- WhatsApp Floating Widget Button -->
+            <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="wts-float" aria-label="Chat no WhatsApp">
+                <img alt="WhatsApp" class="wts-float-icon" src="images/icone-whatsapp.webp">
+            </a>
+        </section>
+
+        <!-- Trustbar Section -->
+        <div class="trustbar">
+            <p>
+                <em>Médicos qualificados • Ambiente moderno e confortável</em><br>
+                <em>Resultado claro • Processos confiáveis</em>
+            </p>
+        </div>
+
+        <!-- About Section -->
+        <section class="section-about" id="sobre">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <div class="about-image-bg"></div>
+                    <img alt="Médico e Paciente" class="img-doctor-patient" src="images/medico-e-paciente.webp">
+                </div>
+                <div class="about-content">
+                    <div class="about-logo">
+                        <img alt="RIBEN Saúde" class="logo-colored" src="images/logo-riben.webp">
+                    </div>
+                    <h2 class="about-title">Tudo o que você precisa para a sua saúde ficar de bem com a vida!</h2>
+                    <div class="about-text">
+                        <p>
+                            A <strong>RIBEN Saúde</strong> nasceu para ser diferente: sem convênio, sem fila, sem burocracia. Atendemos no Centro de Niterói com consultas, exames e avaliações preventivas em um só lugar — com médicos que ouvem, explicam e resolvem.
+                        </p>
+                        <p>
+                            Because acreditamos que cuidar bem de alguém começa por tratá-la como pessoa, não como paciente. <strong>Na RIBEN, saúde é coisa séria, mas pode ser simples, próxima e eficiente.</strong>
+                        </p>
+                    </div>
+                    <a href="#unidade" class="btn-saiba-mais">Saiba mais</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section-testimonials bg-cream">
+            <div class="container">
+                <h2 class="section-title text-center">DEPOIMENTOS</h2>
+                
+                <div class="carousel-wrap">
+                    <button class="carousel-arrow carousel-prev" id="carousel-prev" aria-label="Anterior">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                    </button>
+                    
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Dynamic slides loaded via JavaScript -->
+                    </div>
+                    
+                    <button class="carousel-arrow carousel-next" id="carousel-next" aria-label="Próximo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="carousel-dots" id="carousel-dots">
+                    <!-- Dots loaded via JS -->
+                </div>
+                
+                <div class="google-rating">
+                    <span class="google-stars">★★★★★</span>
+                    <span class="google-score">4,8 no Google</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Steps Section -->
+        <section class="section-steps">
+            <div class="container">
+                <div class="steps-top-icon">
+                    <div class="plus-circle-orange"><span>+</span></div>
+                </div>
+                <h2 class="steps-main-title">Cuidar da sua saúde é simples</h2>
+                <p class="steps-main-desc">
+                    Fale com a <strong>Clínica RIBEN Saúde</strong> e agende sua consulta, exame ou avaliação preventiva tudo no mesmo lugar.
+                </p>
+                
+                <div class="steps-numbers-grid">
+                    <div class="num-col">
+                        <span class="num">01</span>
+                        <div class="num-line"></div>
+                    </div>
+                    <div class="num-col">
+                        <span class="num">02</span>
+                        <div class="num-line"></div>
+                    </div>
+                    <div class="num-col">
+                        <span class="num">03</span>
+                    </div>
+                </div>
+                
+                <div class="steps-color-grid">
+                    <div class="step-col col-light">
+                        <h3>Fale com a RIBEN<br>pelo WhatsApp</h3>
+                        <div class="step-icon-box">
+                            <img alt="WhatsApp" class="icon-wts-circle" src="images/icone-whatsapp.webp">
+                        </div>
+                        <p>Nossa equipe vai entender sua necessidade e orientar o melhor atendimento.</p>
+                        <p class="step-highlight">Sem burocracia.<br>Sem espera.</p>
+                    </div>
+                    <div class="step-col col-dark">
+                        <h3>Agende sua consulta,<br>exame ou preventivo</h3>
+                        <div class="step-icon-box">
+                            <img alt="Agenda" class="icon-outline" src="images/icone-agenda.webp">
+                        </div>
+                        <p>Escolha o melhor dia e horário para você. Valores acessíveis e atendimento organizado.</p>
+                        <p class="step-highlight">Tudo explicado com clareza,<br>antes do atendimento.</p>
+                    </div>
+                    <div class="step-col col-light">
+                        <h3>Seja atendido com<br>rapidez e qualidade</h3>
+                        <div class="step-icon-box">
+                            <img alt="Atendimento" class="icon-outline" src="images/icone-estetoscopio.webp">
+                        </div>
+                        <p>No dia marcado, você é atendido por profissionais qualificados, respeito e pontualidade.</p>
+                        <p class="step-highlight">Cuidado médico eficiente,<br>humano e sem filas.</p>
+                    </div>
+                </div>
+                
+                <div class="steps-final-cta">
+                    <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="btn-steps-wts">
+                        <img alt="WhatsApp" class="wts-mini-icon" src="images/icone-whatsapp.webp">
+                        Agendar agora pelo WhatsApp
+                    </a>
+                    <p class="disclaimer-text">Consulte disponibilidade e valores pelo WhatsApp</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unit Section -->
+        <section class="section-unit" id="unidade">
+            <div class="unit-flex-layout">
+                <div class="unit-content-side">
+                    <h2 class="unit-title">Nossa Unidade</h2>
+                    <div class="unit-info-list">
+                        <div class="unit-info-item">
+                            <img alt="Clínica" class="unit-info-icon" src="images/icone-clinica.webp">
+                            <div class="unit-info-text">
+                                <h3>Niterói</h3>
+                                <p>Rua da Conceição, nº 15<br>Centro - Niterói/RJ</p>
+                            </div>
+                        </div>
+                        <div class="unit-info-item">
+                            <img alt="Relógio" class="unit-info-icon" src="images/icone-relogio.webp">
+                            <div class="unit-info-text">
+                                <h3>Horário de funcionamento</h3>
+                                <p>2ª a 6ª: das 7h30 às 18h<br>Sábado: das 7h30 às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="unit-cta-group">
+                        <a href="https://wa.me/5521993318753" target="_blank" rel="noopener noreferrer" class="btn-dark-rect">
+                            <img alt="WhatsApp" class="wts-icon-mini" src="images/icone-whatsapp.webp">
+                            WhatsApp
+                        </a>
+                        <a href="tel:+552135148800" class="btn-dark-rect">Ligar agora</a>
+                        <a href="https://maps.google.com/?q=Rua+da+Concei%C3%A7%C3%A3o+15+Niter%C3%B3i" target="_blank" rel="noopener noreferrer" class="btn-dark-rect">Como chegar</a>
+                    </div>
+                </div>
+                <div class="unit-map-side">
+                    <iframe class="full-map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20da%20Concei%C3%A7%C3%A3o%2015%20Niter%C3%B3i&amp;output=embed" title="Mapa RIBEN Saúde"></iframe>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer" id="contato">
+        <div class="footer-main">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img alt="RIBEN Saúde" class="footer-logo" src="images/logo-riben.webp">
+                    <p class="footer-tagline">
+                        Atendimento médico humanizado, acessível e com excelência.<br>
+                        Centenas de pacientes confiam na clínica RIBEN Saúde.
+                    </p>
+                    <div class="footer-contacts-grid">
+                        <div class="contact-item">
+                            <img alt="Local" class="contact-icon" src="images/icone-seta.webp">
+                            <span>Rua da Conceição, nº 15<br>Centro - Niterói/RJ</span>
+                        </div>
+                        <div class="contact-item">
+                            <img alt="Telefone" class="contact-icon" src="images/icone-phone.webp">
+                            <a href="tel:+552135148800">(21) 3514.8800</a>
+                        </div>
+                        <div class="contact-item">
+                            <img alt="Relógio" class="contact-icon" src="images/icone-relogio.webp">
+                            <span>2ª a 6ª: das 7h30 às 18h<br>Sábado: das 7h30 às 12h</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon-svg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            </svg>
+                            <a href="mailto:ouvidoria@ribensaude.com.br">ouvidoria@ribensaude.com.br</a>
+                        </div>
+                        <div class="contact-item">
+                            <img alt="WhatsApp" class="contact-icon" src="images/icone-whatsapp-footer.webp">
+                            <a href="https://wa.me/5521993318753">(21) 99331.8753</a>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon-svg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <a href="mailto:contato@ribensaude.com.br">contato@ribensaude.com.br</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4 class="footer-col-title">Navegação</h4>
+                    <ul>
+                        <li><a href="#servicos">Consultas</a></li>
+                        <li><a href="#servicos">Exames</a></li>
+                        <li><a href="#servicos">Avaliação preventiva</a></li>
+                        <li><a href="#sobre">Quem somos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#servicos">Outros serviços</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 class="footer-col-title">Conecte-se</h4>
+                    <div class="social-list">
+                        <a href="https://instagram.com/ribensaude" target="_blank" rel="noopener noreferrer" class="social-item">
+                            <div class="social-box">
+                                <img alt="Instagram" class="social-img" src="images/icone-insta.webp">
+                            </div>
+                            <span>ribensaude</span>
+                        </a>
+                        <a href="https://facebook.com/ribensaude" target="_blank" rel="noopener noreferrer" class="social-item">
+                            <div class="social-box">
+                                <svg class="social-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+                                </svg>
+                            </div>
+                            <span>ribensaude</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <span>Responsável Técnico | Marco Antonio Orsini Neves &nbsp;&nbsp; CRM | 52978027</span>
+                <span>CNPJ Unidade | 42.410.827/0001-13</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

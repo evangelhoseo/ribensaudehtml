@@ -1,0 +1,5 @@
+lp-riben/
+node_modules/
+id_rsa.ppk
+.agents/
+.gemini/
