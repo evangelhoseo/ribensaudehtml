@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#1e4c26">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#1e4c26"/>
+    <g transform="translate(600,400)">
+      <circle r="150" fill="#fffdee"/>
+      <g fill="#ef7e18">
+        <ellipse cx="0" cy="-55" rx="38" ry="55"/>
+        <ellipse cx="0" cy="55" rx="38" ry="55"/>
+        <ellipse cx="-55" cy="0" rx="55" ry="38"/>
+        <ellipse cx="55" cy="0" rx="55" ry="38"/>
+      </g>
+    </g>
+  </svg>
+</template>
+<x-dc>
+<helmet>
+  <title>Quem Somos | RIBEN Saúde — Clínica em Niterói</title>
+  <meta name="description" content="Conheça a RIBEN Saúde: clínica de consultas, exames e check-ups com atendimento humanizado e sem burocracia no Centro de Niterói.">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/styles.css">
+  <script src="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/_ds_bundle.js"></script>
+  <style>
+    body{margin:0;background:#fffdee;font-family:'Mulish','Segoe UI',sans-serif;color:#23291f}
+    a{color:#1e4c26;text-decoration:none}
+    a:hover{color:#ef7e18}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "RIBEN Saúde",
+    "url": "https://www.ribensaude.com.br/",
+    "telephone": "+552135148800",
+    "address": { "@type": "PostalAddress", "streetAddress": "Rua da Conceição, 15", "addressLocality": "Niterói", "addressRegion": "RJ", "postalCode": "24020-080", "addressCountry": "BR" },
+    "geo": { "@type": "GeoCoordinates", "latitude": -22.8932, "longitude": -43.1244 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "12:00" }
+    ],
+    "hasMap": "https://maps.google.com/?cid=12029551923820471257",
+    "sameAs": ["https://instagram.com/ribensaude", "https://facebook.com/ribensaude"],
+    "medicalSpecialty": ["Cardiovascular","Dermatology","Gynecologic","Pediatric","Psychiatric"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quem é o responsável técnico da RIBEN Saúde?","acceptedAnswer":{"@type":"Answer","text":"O responsável técnico é o Dr. Marco Antonio Orsini Neves, CRM 52978027. A RIBEN Saúde é uma clínica regularizada (CNPJ 42.410.827/0001-13) com atendimento no Centro de Niterói."}},{"@type":"Question","name":"Há quanto tempo a RIBEN Saúde existe?","acceptedAnswer":{"@type":"Answer","text":"[DADO REAL PENDENTE — validar com a clínica]"}},{"@type":"Question","name":"O que torna a RIBEN diferente de outras clínicas de Niterói?","acceptedAnswer":{"@type":"Answer","text":"Três coisas: tudo em um só lugar (consultas, exames e check-ups), atendimento com hora marcada e sem burocracia de convênio, e preço justo comunicado com clareza antes do agendamento — no Centro de Niterói."}},{"@type":"Question","name":"A estrutura é acessível para pessoas com mobilidade reduzida?","acceptedAnswer":{"@type":"Answer","text":"[DADO REAL PENDENTE — validar com a clínica]"}},{"@type":"Question","name":"Os médicos são especialistas registrados?","acceptedAnswer":{"@type":"Answer","text":"Sim. O corpo clínico é formado por profissionais qualificados e registrados no CRM. [DADO REAL PENDENTE — validar com a clínica]"}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.ribensaude.com.br/"},{"@type":"ListItem","position":2,"name":"Quem somos","item":"https://www.ribensaude.com.br/quem-somos/"}]}
+  </script>
+</helmet>
+
+<div style="overflow-x:clip" data-screen-label="A Clínica">
+
+  <!-- ===== Nav ===== -->
+  <div style="background:#fffdee;border-bottom:1px solid #e4e2d2;display:flex;justify-content:center;position:sticky;top:0;z-index:50">
+    <div style="width:1200px;max-width:calc(100% - 48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 0">
+      <a href="Home.dc.html"><img src="assets/logo/riben-logo-verde.svg" alt="RIBEN Saúde" style="height:44px;display:block"></a>
+      <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+        <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-weight:700;font-size:14px">
+          <a href="Consultas.dc.html">Consultas</a>
+          <a href="Exames.dc.html">Exames</a>
+          <a href="Avaliacoes Preventivas.dc.html">Avaliações Preventivas</a>
+          <a href="Como Funciona.dc.html">Como funciona</a>
+          <a href="A Clinica.dc.html">A clínica</a>
+          <a href="Blog.dc.html">Blog</a>
+          <a href="Contato.dc.html">Contato</a>
+        </nav>
+        <a href="whatsapp://send?phone=5521993318753" style="display:inline-flex;align-items:center;gap:8px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:14px;padding:11px 22px;border-radius:999px;transition:background .2s" style-hover="background:#d96e0f;color:#fffdee">
+          <img src="assets/icons/bege/icon-03.svg" alt="" style="width:18px;height:18px">Agendar agora
+        </a>
+      </sc-if>
+      <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+        <button onClick="{{ openMenu }}" aria-label="Abrir menu" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;gap:5px;padding:10px">
+          <div style="width:22px;height:2px;background:#23291f;border-radius:2px"></div>
+          <div style="width:22px;height:2px;background:#23291f;border-radius:2px"></div>
+          <div style="width:22px;height:2px;background:#23291f;border-radius:2px"></div>
+        </button>
+      </sc-if>
+    </div>
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <div style="position:fixed;inset:0;background:#fffdee;z-index:200;display:flex;flex-direction:column;overflow-y:auto" data-screen-label="Menu mobile">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 24px">
+          <img src="assets/logo/riben-logo-verde.svg" alt="RIBEN Saúde" style="height:40px">
+          <button onClick="{{ closeMenu }}" aria-label="Fechar menu" style="width:46px;height:46px;border:1.5px solid #23291f;border-radius:10px;background:transparent;cursor:pointer;position:relative;flex:none">
+            <div style="position:absolute;left:50%;top:50%;width:20px;height:2px;background:#23291f;transform:translate(-50%,-50%) rotate(45deg)"></div>
+            <div style="position:absolute;left:50%;top:50%;width:20px;height:2px;background:#23291f;transform:translate(-50%,-50%) rotate(-45deg)"></div>
+          </button>
+        </div>
+        <nav style="display:flex;flex-direction:column;padding:0 24px;margin-top:8px">
+          <a href="Consultas.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Consultas</a>
+          <a href="Exames.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Exames</a>
+          <a href="Avaliacoes Preventivas.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Avaliações Preventivas</a>
+          <a href="Como Funciona.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Como funciona</a>
+          <a href="A Clinica.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">A clínica</a>
+          <a href="Blog.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Blog</a>
+          <a href="Contato.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Contato</a>
+        </nav>
+        <div style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding:24px;gap:16px">
+          <a href="#" aria-label="Instagram" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px"><img src="assets/icons/verde/icon-01.svg" alt="" style="width:26px;height:26px"></a>
+          <a href="whatsapp://send?phone=5521993318753" style="display:inline-flex;align-items:center;gap:8px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px" style-hover="background:#d96e0f;color:#fffdee">
+            <img src="assets/icons/bege/icon-03.svg" alt="" style="width:18px;height:18px">Agende agora
+          </a>
+        </div>
+      </div>
+    </sc-if>
+  </div>
+
+  <!-- ===== Hero ===== -->
+  <div style="background:#faf3d9;display:flex;justify-content:center" data-screen-label="Hero a clínica">
+    <div style="width:1200px;max-width:calc(100% - 48px);display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:56px 0">
+      <div style="flex:1 1 420px;min-width:0">
+        <div style="font-size:13px;font-weight:700;color:#52584c;margin-bottom:14px"><a href="Home.dc.html">Início</a> <span style="color:#9a9c8d">/</span> <span style="color:#ef7e18">A clínica</span></div>
+        <h1 style="font-family:'Poppins','Segoe UI',sans-serif;font-weight:700;font-size:clamp(30px,4.5vw,44px);line-height:1.12;color:#1e4c26;margin:0 0 16px">Quem somos</h1>
+        <p style="font-size:17px;line-height:1.65;color:#52584c;margin:0 0 28px">São vários consultórios equipados, recepção ampla e climatizada, salas de exame modernas — tudo em um só endereço, no coração do Centro de Niterói. Sem convênio, sem fila, sem burocracia.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px">
+          <span style="display:inline-flex;align-items:center;gap:7px;background:#ffffff;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700;color:#1e4c26"><img src="assets/icons/verde/icon-43.svg" alt="" style="width:18px;height:18px">Diversas especialidades</span>
+          <span data-google-reviews="dynamic" style="display:inline-flex;align-items:center;gap:7px;background:#ffffff;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700;color:#1e4c26"><img src="assets/icons/verde/icon-07.svg" alt="" style="width:18px;height:18px">Avaliações no Google</span>
+          <span style="display:inline-flex;align-items:center;gap:7px;background:#ffffff;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700;color:#1e4c26"><img src="assets/icons/verde/icon-28.svg" alt="" style="width:18px;height:18px">Agendamento 24h</span>
+        </div>
+        <a href="whatsapp://send?phone=5521993318753&text=Ol%C3%A1!%20Quero%20conhecer%20a%20cl%C3%ADnica%20e%20agendar%20um%20atendimento." style="display:inline-flex;align-items:center;gap:10px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:16px;padding:15px 28px;border-radius:999px" style-hover="background:#d96e0f;color:#fffdee">
+          <img src="assets/icons/bege/icon-03.svg" alt="" style="width:20px;height:20px">Agendar uma visita
+        </a>
+      </div>
+      <div style="flex:1 1 440px;min-width:0;display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:180px 180px;gap:14px">
+        <img src="assets/fotos/novo-recepcao.jpg" alt="Recepção da RIBEN Saúde" style="grid-row:1 / span 2;width:100%;height:100%;object-fit:cover;border-radius:20px">
+        <img src="assets/fotos/novo-espera.jpg" alt="Sala de espera" style="width:100%;height:100%;object-fit:cover;border-radius:20px">
+        <img src="assets/fotos/wa-10.jpeg" alt="Fachada da clínica no Centro de Niterói" style="width:100%;height:100%;object-fit:cover;border-radius:20px">
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Estrutura ===== -->
+  <div style="background:#ffffff;display:flex;justify-content:center" data-screen-label="Estrutura">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:72px 0">
+      <div style="text-align:center;margin-bottom:44px">
+        <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#ef7e18;margin-bottom:10px">Nossa estrutura</div>
+        <h2 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(26px,3.6vw,36px);color:#1e4c26;margin:0 0 12px">Tudo o que você precisa, em um só lugar.</h2>
+        <p style="font-size:16px;line-height:1.6;color:#52584c;max-width:640px;margin:0 auto">Consultas, exames de imagem, laboratório e odontologia funcionam lado a lado — você resolve tudo em uma única visita.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px">
+        <div style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px">
+          <div style="width:52px;height:52px;border-radius:13px;background:#faf3d9;display:flex;align-items:center;justify-content:center"><img src="assets/icons/verde/icon-43.svg" alt="" style="width:30px;height:30px"></div>
+          <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;color:#1e4c26">Vários consultórios equipados</div>
+          <p style="font-size:14px;line-height:1.6;color:#52584c;margin:0">Consultórios amplos e climatizados para as diversas especialidades, com atendimentos acontecendo em paralelo — sem espera longa.</p>
+        </div>
+        <div style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px">
+          <div style="width:52px;height:52px;border-radius:13px;background:#faf3d9;display:flex;align-items:center;justify-content:center"><img src="assets/icons/verde/icon-26.svg" alt="" style="width:30px;height:30px"></div>
+          <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;color:#1e4c26">Salas de exame de imagem</div>
+          <p style="font-size:14px;line-height:1.6;color:#52584c;margin:0">Ultrassonografia e exames de imagem com equipamentos modernos e laudo explicado com clareza.</p>
+        </div>
+        <div style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px">
+          <div style="width:52px;height:52px;border-radius:13px;background:#faf3d9;display:flex;align-items:center;justify-content:center"><img src="assets/icons/verde/icon-24.svg" alt="" style="width:30px;height:30px"></div>
+          <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;color:#1e4c26">Coleta laboratorial</div>
+          <p style="font-size:14px;line-height:1.6;color:#52584c;margin:0">Sala de coleta dedicada para exames de sangue e laboratório, com resultados rápidos e confiáveis.</p>
+        </div>
+        <div style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px">
+          <div style="width:52px;height:52px;border-radius:13px;background:#faf3d9;display:flex;align-items:center;justify-content:center"><img src="assets/icons/verde/icon-38.svg" alt="" style="width:30px;height:30px"></div>
+          <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;color:#1e4c26">Odontologia completa</div>
+          <p style="font-size:14px;line-height:1.6;color:#52584c;margin:0">Consultório odontológico próprio, integrado à clínica — cuide dos dentes no mesmo lugar.</p>
+        </div>
+        <div style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px">
+          <div style="width:52px;height:52px;border-radius:13px;background:#faf3d9;display:flex;align-items:center;justify-content:center"><img src="assets/icons/verde/icon-40.svg" alt="" style="width:30px;height:30px"></div>
+          <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;color:#1e4c26">Saúde da mulher</div>
+          <p style="font-size:14px;line-height:1.6;color:#52584c;margin:0">Consultórios ginecológicos equipados para consultas, preventivo e acompanhamento.</p>
+        </div>
+        <div style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px">
+          <div style="width:52px;height:52px;border-radius:13px;background:#faf3d9;display:flex;align-items:center;justify-content:center"><img src="assets/icons/verde/icon-12.svg" alt="" style="width:30px;height:30px"></div>
+          <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;color:#1e4c26">Recepção ampla e acessível</div>
+          <p style="font-size:14px;line-height:1.6;color:#52584c;margin:0">Sala de espera confortável, climatizada e com acessibilidade, no coração do Centro de Niterói.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Galeria ===== -->
+  <div style="background:#faf3d9 url('assets/images/pattern-cream-texture.png');display:flex;justify-content:center" data-screen-label="Galeria">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:72px 0">
+      <div style="text-align:center;margin-bottom:40px">
+        <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#ef7e18;margin-bottom:10px">Conheça por dentro</div>
+        <h2 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(26px,3.6vw,36px);color:#1e4c26;margin:0">Espaço amplo, moderno e acolhedor</h2>
+      </div>
+      <div onClick="{{ onGalleryClick }}" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+        <figure data-foto="assets/fotos/novo-recepcao.jpg" data-cap="Recepção principal" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/novo-recepcao.jpg" alt="Recepção principal" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Recepção principal</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/novo-espera.jpg" data-cap="Sala de espera ampla e climatizada" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/novo-espera.jpg" alt="Sala de espera ampla e climatizada" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Sala de espera ampla e climatizada</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/novo-parede.jpg" data-cap="Ambiente pensado para o seu bem-estar" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/novo-parede.jpg" alt="Ambiente pensado para o seu bem-estar" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Ambiente pensado para o seu bem-estar</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/wa-08.jpeg" data-cap="Sala de ultrassonografia" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/wa-08.jpeg" alt="Sala de ultrassonografia" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Sala de ultrassonografia</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/wa-05.jpeg" data-cap="Consultório médico equipado" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/wa-05.jpeg" alt="Consultório médico equipado" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Consultório médico equipado</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/wa-14.jpeg" data-cap="Consultório de saúde da mulher" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/wa-14.jpeg" alt="Consultório de saúde da mulher" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Consultório de saúde da mulher</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/wa-16.jpeg" data-cap="Consultório odontológico" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/wa-16.jpeg" alt="Consultório odontológico" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Consultório odontológico</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/wa-19.jpeg" data-cap="Sala de exames" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/wa-19.jpeg" alt="Sala de exames" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Sala de exames</figcaption>
+        </figure>
+        <figure data-foto="assets/fotos/wa-10.jpeg" data-cap="Nossa fachada no Centro de Niterói" style="margin:0;cursor:zoom-in;position:relative;border-radius:16px;overflow:hidden;background:#e4e2d2">
+          <img src="assets/fotos/wa-10.jpeg" alt="Nossa fachada no Centro de Niterói" style="display:block;width:100%;height:240px;object-fit:cover;transition:transform .3s;pointer-events:none" style-hover="transform:scale(1.04)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(22,57,28,.75));color:#fffdee;font-size:13.5px;font-weight:700;padding:28px 16px 12px;pointer-events:none">Nossa fachada no Centro de Niterói</figcaption>
+        </figure>
+      </div>
+      <sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+        <div onClick="{{ closeLightbox }}" style="position:fixed;inset:0;background:rgba(22,57,28,.92);z-index:300;display:flex;align-items:center;justify-content:center;cursor:zoom-out;padding:32px" data-screen-label="Lightbox">
+          <div style="width:min(1100px,100%);height:82vh;border-radius:16px;box-shadow:0 24px 64px rgba(0,0,0,.4);background-color:#16391c;background-image:url({{ lightboxSrc }});background-size:contain;background-position:center;background-repeat:no-repeat"></div>
+          <div style="position:absolute;left:0;right:0;bottom:28px;text-align:center;color:#fffdee;font-weight:700;font-size:15px">{{ lightboxCap }}</div>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+
+  <!-- ===== Localização / mapa ===== -->
+  <div id="localizacao" style="background:#ffffff;display:flex;justify-content:center" data-screen-label="Localização">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:72px 0;display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
+      <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;justify-content:center">
+        <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#ef7e18;margin-bottom:10px">Onde estamos</div>
+        <h2 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(26px,3.6vw,36px);color:#1e4c26;margin:0 0 16px">No coração do Centro de Niterói</h2>
+        <p style="font-size:16px;line-height:1.65;color:#52584c;margin:0 0 26px">Fácil de chegar a pé, de ônibus ou pelas barcas — a poucos minutos do terminal. Chegou, foi atendido.</p>
+        <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:28px">
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <img src="assets/icons/verde/icon-15.svg" alt="" style="width:24px;height:24px;flex:none;margin-top:2px">
+            <div><div style="font-weight:800;color:#1e4c26;font-size:15px">Endereço</div><div style="font-size:14.5px;color:#52584c">Rua da Conceição, 15 — Centro, Niterói/RJ, CEP 24020-080</div></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <img src="assets/icons/verde/icon-28.svg" alt="" style="width:24px;height:24px;flex:none;margin-top:2px">
+            <div><div style="font-weight:800;color:#1e4c26;font-size:15px">Horário de atendimento</div><div style="font-size:14.5px;color:#52584c">Segunda a sexta, 7h30 às 18h · Sábado, 7h30 às 12h</div></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <img src="assets/icons/verde/icon-55.svg" alt="" style="width:24px;height:24px;flex:none;margin-top:2px">
+            <div><div style="font-weight:800;color:#1e4c26;font-size:15px">Telefone e WhatsApp</div><div style="font-size:14.5px;color:#52584c"><a href="tel:+552135148800">(21) 3514-8800</a></div></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a href="https://www.google.com/maps/search/RIBEN+Saúde+Niterói" target="_blank" style="display:inline-flex;align-items:center;gap:8px;border:2px solid #1e4c26;color:#1e4c26;font-weight:700;font-size:14.5px;padding:12px 24px;border-radius:999px" style-hover="background:#1e4c26;color:#fffdee">
+            <img src="assets/icons/verde/icon-15.svg" alt="" style="width:18px;height:18px">Como chegar
+          </a>
+          <a href="whatsapp://send?phone=5521993318753&text=Ol%C3%A1!%20Quero%20agendar%20um%20atendimento%20na%20cl%C3%ADnica." style="display:inline-flex;align-items:center;gap:8px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:14.5px;padding:13px 24px;border-radius:999px" style-hover="background:#d96e0f;color:#fffdee">
+            <img src="assets/icons/bege/icon-03.svg" alt="" style="width:18px;height:18px">Agendar pelo WhatsApp
+          </a>
+        </div>
+      </div>
+      <div style="flex:1 1 460px;min-width:0;border-radius:20px;overflow:hidden;border:1px solid #e4e2d2;min-height:380px">
+        <iframe src="{{ mapSrc }}" title="Mapa — RIBEN Saúde, Centro de Niterói" style="border:0;width:100%;height:100%;min-height:380px;display:block" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen="{{ true }}"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FAQ ===== -->
+  <div style="background:#faf3d9;display:flex;justify-content:center" data-screen-label="FAQ">
+    <div style="width:900px;max-width:calc(100% - 48px);padding:72px 0">
+      <div style="text-align:center;margin-bottom:40px">
+        <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#ef7e18;margin-bottom:10px">Dúvidas frequentes</div>
+        <h2 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(26px,3.6vw,36px);color:#1e4c26;margin:0">O que mais perguntam para a gente</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <sc-for list="{{ faqs }}" as="q" hint-placeholder-count="4">
+          <div style="background:#ffffff;border-radius:14px;overflow:hidden">
+            <button onClick="{{ q.toggle }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;border:none;background:transparent;cursor:pointer;padding:20px 24px;text-align:left;font-family:'Poppins',sans-serif;font-weight:600;font-size:16px;color:#1e4c26">
+              {{ q.q }}
+              <span style="flex:none;font-size:22px;font-weight:400;color:#ef7e18;line-height:1">{{ q.mark }}</span>
+            </button>
+            <sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}">
+              <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.65;color:#52584c">{{ q.a }}</p>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CTA band ===== -->
+  <div style="background:#1e4c26;display:flex;justify-content:center" data-screen-label="CTA final">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:64px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px">
+      <div style="max-width:620px">
+        <h2 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(24px,3.4vw,32px);color:#fffdee;margin:0 0 10px;line-height:1.2">Venha conhecer a RIBEN de perto.</h2>
+        <p style="font-size:16px;color:#cfd9cf;margin:0">Agende pelo WhatsApp e seja recebido sem fila, sem espera e sem burocracia.</p>
+      </div>
+      <a href="whatsapp://send?phone=5521993318753&text=Ol%C3%A1!%20Quero%20agendar%20um%20atendimento." style="display:inline-flex;align-items:center;gap:10px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:17px;padding:17px 32px;border-radius:999px;flex:none" style-hover="background:#d96e0f;color:#fffdee">
+        <img src="assets/icons/bege/icon-03.svg" alt="" style="width:22px;height:22px">Agendar pelo WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <div style="background:#16391c;display:flex;justify-content:center" data-screen-label="Footer">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:44px 0 28px;display:flex;flex-direction:column;gap:22px">
+      <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+        <img src="assets/logo/riben-logo-creme.svg" alt="RIBEN Saúde" style="height:36px">
+        <div style="display:flex;flex-wrap:wrap;gap:20px;font-size:14px;color:#cfd9cf">
+          <span style="display:flex;align-items:center;gap:7px"><img src="assets/icons/bege/icon-15.svg" alt="" style="width:16px;height:16px">Rua da Conceição, 15 — Centro, Niterói/RJ, CEP 24020-080</span>
+          <a href="tel:+552135148800" style="display:flex;align-items:center;gap:7px;color:#cfd9cf" style-hover="color:#ef7e18"><img src="assets/icons/bege/icon-55.svg" alt="" style="width:16px;height:16px">(21) 3514-8800</a>
+          <a href="whatsapp://send?phone=5521993318753" style="display:flex;align-items:center;gap:7px;color:#cfd9cf" style-hover="color:#ef7e18"><img src="assets/icons/bege/icon-03.svg" alt="" style="width:16px;height:16px">WhatsApp</a>
+            <span style="display:flex;align-items:center;gap:7px"><img src="assets/icons/bege/icon-28.svg" alt="" style="width:16px;height:16px">Seg a sex 7h30–18h · Sáb 7h30–12h</span>
+        </div>
+      </div>
+      <div style="border-top:1px solid rgba(255,253,238,.14);padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-size:14px">
+        <a href="Home.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Início</a>
+                <a href="A Clinica.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">A clínica</a>
+        <a href="Blog.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Blog</a>
+        <a href="Perguntas Frequentes.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Perguntas frequentes</a>
+        <a href="Contato.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Contato</a>
+        <span style="color:#9db39d;font-size:12px">© 2026 RIBEN Saúde · Feito por <a href="https://agenciafocodigital.com.br/" target="_blank" style="color:#9db39d;text-decoration:underline" style-hover="color:#ef7e18">Agência Foco Digital</a></span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;mapZoom&quot;: { &quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 16, &quot;min&quot;: 13, &quot;max&quot;: 18, &quot;step&quot;: 1, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;Mapa&quot; }
+}">
+class Component extends DCLogic {
+  state = { faqOpen: 0, menuOpen: false, lightbox: null, vw: typeof window !== 'undefined' ? window.innerWidth : 1200 };
+
+  componentDidMount() {
+    this.onResize = () => this.setState({ vw: window.innerWidth });
+    window.addEventListener('resize', this.onResize);
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
+
+  renderVals() {
+    const isMobile = this.state.vw <= 1080;
+
+    const zoom = this.props.mapZoom ?? 16;
+        const faqs = [
+      { q: "Quem é o responsável técnico da RIBEN Saúde?", a: "O responsável técnico é o Dr. Marco Antonio Orsini Neves, CRM 52978027. A RIBEN Saúde é uma clínica regularizada (CNPJ 42.410.827/0001-13) com atendimento no Centro de Niterói." },
+      { q: "Há quanto tempo a RIBEN Saúde existe?", a: "[DADO REAL PENDENTE — validar com a clínica]" },
+      { q: "O que torna a RIBEN diferente de outras clínicas de Niterói?", a: "Três coisas: tudo em um só lugar (consultas, exames e check-ups), atendimento com hora marcada e sem burocracia de convênio, e preço justo comunicado com clareza antes do agendamento — no Centro de Niterói." },
+      { q: "A estrutura é acessível para pessoas com mobilidade reduzida?", a: "[DADO REAL PENDENTE — validar com a clínica]" },
+      { q: "Os médicos são especialistas registrados?", a: "Sim. O corpo clínico é formado por profissionais qualificados e registrados no CRM. [DADO REAL PENDENTE — validar com a clínica]" },
+    ].map((f, i) => ({
+      ...f,
+      open: this.state.faqOpen === i,
+      mark: this.state.faqOpen === i ? '–' : '+',
+      toggle: () => this.setState({ faqOpen: this.state.faqOpen === i ? -1 : i }),
+    }));
+    return {
+      faqs,
+      isMobile,
+      isDesktop: !isMobile,
+      menuOpen: isMobile && this.state.menuOpen,
+      openMenu: () => this.setState({ menuOpen: true }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      onGalleryClick: (e) => {
+        const fig = e.target.closest('figure[data-foto]');
+        if (fig) { const im = fig.querySelector('img'); this.setState({ lightbox: { src: (im && im.src) || fig.getAttribute('data-foto'), cap: fig.getAttribute('data-cap') } }); }
+      },
+      lightboxOpen: !!this.state.lightbox,
+      lightboxSrc: this.state.lightbox ? this.state.lightbox.src : '',
+      lightboxCap: this.state.lightbox ? this.state.lightbox.cap : '',
+      closeLightbox: () => this.setState({ lightbox: null }),
+      mapSrc: 'https://www.google.com/maps?q=' + encodeURIComponent('Riben Saúde, R. da Conceição, 15, Centro, Niterói - RJ, 24020-080') + '&z=' + zoom + '&output=embed',
+    };
+  }
+}
+</script>
+</body>
+</html>

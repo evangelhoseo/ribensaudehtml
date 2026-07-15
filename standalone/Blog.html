@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="ext-resource-dependency" content="assets/blog/exames-preparo.jpg" data-resource-id="assets/blog/exames-preparo.jpg">
+<meta name="ext-resource-dependency" content="assets/blog/checkup-preventivo.jpg" data-resource-id="assets/blog/checkup-preventivo.jpg">
+<meta name="ext-resource-dependency" content="assets/blog/pre-natal.jpg" data-resource-id="assets/blog/pre-natal.jpg">
+<meta name="ext-resource-dependency" content="assets/blog/pediatria.jpg" data-resource-id="assets/blog/pediatria.jpg">
+<meta name="ext-resource-dependency" content="assets/blog/cardiologia.jpg" data-resource-id="assets/blog/cardiologia.jpg">
+<meta name="ext-resource-dependency" content="assets/blog/nutricao.jpg" data-resource-id="assets/blog/nutricao.jpg">
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#1e4c26">
+  <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="80" fill="#ef7e18"/>
+    <path d="M80 70 L120 70 L120 130 L80 130 Z" fill="#1e4c26"/>
+    <circle cx="85" cy="85" r="3" fill="#fffdee"/>
+    <circle cx="115" cy="85" r="3" fill="#fffdee"/>
+  </svg>
+</template>
+
+<x-dc>
+
+<helmet>
+  <title>Blog RIBEN Saúde: saúde explicada de um jeito simples</title>
+  <meta name="description" content="Artigos sobre exames, prevenção, saúde da mulher, saúde infantil e mais — escritos pela equipe da RIBEN Saúde, em Niterói.">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/styles.css">
+  <script src="_ds/riben-sa-de-design-system-38770fa3-1388-477c-8548-92b4a009bf10/_ds_bundle.js"></script>
+    <style>
+    body{margin:0;background:#fffdee;font-family:'Mulish','Segoe UI',sans-serif;color:#23291f}
+    a{color:#1e4c26;text-decoration:none}
+    a:hover{color:#ef7e18}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "RIBEN Saúde",
+    "url": "https://www.ribensaude.com.br/",
+    "telephone": "+552135148800",
+    "address": { "@type": "PostalAddress", "streetAddress": "Rua da Conceição, 15", "addressLocality": "Niterói", "addressRegion": "RJ", "postalCode": "24020-080", "addressCountry": "BR" },
+    "geo": { "@type": "GeoCoordinates", "latitude": -22.8932, "longitude": -43.1244 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "12:00" }
+    ],
+    "hasMap": "https://maps.google.com/?cid=12029551923820471257",
+    "sameAs": ["https://instagram.com/ribensaude", "https://facebook.com/ribensaude"],
+    "medicalSpecialty": ["Cardiovascular","Dermatology","Gynecologic","Pediatric","Psychiatric"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.ribensaude.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.ribensaude.com.br/blog/"}]}
+  </script>
+</helmet>
+
+<div style="overflow-x:clip" data-screen-label="Blog">
+
+  <!-- ===== Nav ===== -->
+  <div style="background:#fffdee;border-bottom:1px solid #e4e2d2;display:flex;justify-content:center;position:sticky;top:0;z-index:50">
+    <div style="width:1200px;max-width:calc(100% - 48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 0">
+      <a href="Home.dc.html"><img src="assets/logo/riben-logo-verde.svg" alt="RIBEN Saúde" style="height:44px;display:block"></a>
+      <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+        <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-weight:700;font-size:14px">
+          <a href="Consultas.dc.html">Consultas</a>
+          <a href="Exames.dc.html">Exames</a>
+          <a href="Avaliacoes Preventivas.dc.html">Avaliações Preventivas</a>
+          <a href="Como Funciona.dc.html">Como funciona</a>
+          <a href="A Clinica.dc.html">A clínica</a>
+          <a href="Blog.dc.html" style="color:#ef7e18">Blog</a>
+          <a href="Contato.dc.html">Contato</a>
+        </nav>
+        <a href="whatsapp://send?phone=5521993318753" style="display:inline-flex;align-items:center;gap:8px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:14px;padding:11px 22px;border-radius:999px;transition:background .2s" style-hover="background:#d96e0f;color:#fffdee">
+          <img src="assets/icons/bege/icon-03.svg" alt="" style="width:18px;height:18px">Agendar agora
+        </a>
+      </sc-if>
+      <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+        <button onClick="{{ openMenu }}" aria-label="Abrir menu" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;gap:5px;padding:10px">
+          <div style="width:22px;height:2px;background:#23291f;border-radius:2px"></div>
+          <div style="width:22px;height:2px;background:#23291f;border-radius:2px"></div>
+          <div style="width:22px;height:2px;background:#23291f;border-radius:2px"></div>
+        </button>
+      </sc-if>
+    </div>
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <div style="position:fixed;inset:0;background:#fffdee;z-index:200;display:flex;flex-direction:column;overflow-y:auto" data-screen-label="Menu mobile">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 24px">
+          <img src="assets/logo/riben-logo-verde.svg" alt="RIBEN Saúde" style="height:40px">
+          <button onClick="{{ closeMenu }}" aria-label="Fechar menu" style="width:46px;height:46px;border:1.5px solid #23291f;border-radius:10px;background:transparent;cursor:pointer;position:relative;flex:none">
+            <div style="position:absolute;left:50%;top:50%;width:20px;height:2px;background:#23291f;transform:translate(-50%,-50%) rotate(45deg)"></div>
+            <div style="position:absolute;left:50%;top:50%;width:20px;height:2px;background:#23291f;transform:translate(-50%,-50%) rotate(-45deg)"></div>
+          </button>
+        </div>
+        <nav style="display:flex;flex-direction:column;padding:0 24px;margin-top:8px">
+          <a href="Consultas.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Consultas</a>
+          <a href="Exames.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Exames</a>
+          <a href="Avaliacoes Preventivas.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Avaliações Preventivas</a>
+          <a href="Como Funciona.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Como funciona</a>
+          <a href="A Clinica.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">A clínica</a>
+          <a href="Blog.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Blog</a>
+          <a href="Contato.dc.html" onClick="{{ closeMenu }}" style="display:block;padding:19px 0;border-top:1px solid #e4e2d2;font-size:17px;font-weight:600;color:#1e4c26">Contato</a>
+        </nav>
+        <div style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding:24px;gap:16px">
+          <a href="#" aria-label="Instagram" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px"><img src="assets/icons/verde/icon-01.svg" alt="" style="width:26px;height:26px"></a>
+          <a href="whatsapp://send?phone=5521993318753" style="display:inline-flex;align-items:center;gap:8px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px" style-hover="background:#d96e0f;color:#fffdee">
+            <img src="assets/icons/bege/icon-03.svg" alt="" style="width:18px;height:18px">Agende agora
+          </a>
+        </div>
+      </div>
+    </sc-if>
+  </div>
+
+  <!-- ===== Hero ===== -->
+  <div style="background:#faf3d9;display:flex;justify-content:center" data-screen-label="Hero blog">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:52px 0 44px">
+      <div style="font-size:13px;font-weight:700;color:#52584c;margin-bottom:14px"><a href="Home.dc.html">Início</a> <span style="color:#9a9c8d">/</span> <span style="color:#ef7e18">Blog</span></div>
+      <h1 style="font-family:'Poppins','Segoe UI',sans-serif;font-weight:700;font-size:clamp(30px,4.5vw,42px);line-height:1.12;color:#1e4c26;margin:0 0 14px;max-width:760px">Saúde explicada de um jeito simples</h1>
+      <p style="font-size:17px;line-height:1.65;color:#52584c;margin:0;max-width:640px">Artigos escritos pela nossa equipe sobre exames, prevenção e cuidado com a saúde — sem jargão, sem complicação.</p>
+    </div>
+  </div>
+
+  <!-- ===== Filtros + lista ===== -->
+  <div style="background:#ffffff;display:flex;justify-content:center" data-screen-label="Lista de posts">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:48px 0 72px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px">
+        <sc-for list="{{ filters }}" as="f" hint-placeholder-count="7">
+          <button onClick="{{ f.on }}" style="border:2px solid {{ f.border }};background:{{ f.bg }};color:{{ f.color }};border-radius:999px;padding:9px 20px;font-family:'Mulish',sans-serif;font-weight:700;font-size:14px;cursor:pointer;transition:all .15s">{{ f.label }}</button>
+        </sc-for>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px">
+        <sc-for list="{{ posts }}" as="p" hint-placeholder-count="6">
+          <a href="{{ p.href }}" style="background:#fffdee;border:1px solid #f1efe3;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s;color:inherit" style-hover="box-shadow:0 8px 24px rgba(30,76,38,.10)">
+            <div style="width:100%;height:190px"><img src="{{ p.photo }}" alt="{{ p.title }}" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+            <div style="padding:22px;display:flex;flex-direction:column;gap:10px;flex:1">
+              <span style="align-self:flex-start;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#1e4c26;background:#fce6cc;border-radius:999px;padding:5px 12px">{{ p.cat }}</span>
+              <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:19px;color:#1e4c26;line-height:1.3">{{ p.title }}</div>
+              <div style="font-size:14px;line-height:1.55;color:#52584c;flex:1">{{ p.excerpt }}</div>
+              <div style="font-size:13px;color:#9a9c8d;font-weight:600">{{ p.date }} · {{ p.readTime }}</div>
+            </div>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CTA band ===== -->
+  <div style="background:#1e4c26;display:flex;justify-content:center" data-screen-label="CTA final">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:64px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px">
+      <div style="max-width:620px">
+        <h2 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(24px,3.4vw,32px);color:#fffdee;margin:0 0 10px;line-height:1.2">Ficou com alguma dúvida sobre sua saúde?</h2>
+        <p style="font-size:16px;color:#cfd9cf;margin:0">Fale com a nossa equipe pelo WhatsApp e agende sua consulta ou exame.</p>
+      </div>
+      <a href="whatsapp://send?phone=5521993318753" style="display:inline-flex;align-items:center;gap:10px;background:#ef7e18;color:#fffdee;font-weight:700;font-size:17px;padding:17px 32px;border-radius:999px;flex:none" style-hover="background:#d96e0f;color:#fffdee">
+        <img src="assets/icons/bege/icon-03.svg" alt="" style="width:22px;height:22px">Agendar pelo WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <div style="background:#16391c;display:flex;justify-content:center" data-screen-label="Footer">
+    <div style="width:1200px;max-width:calc(100% - 48px);padding:44px 0 28px;display:flex;flex-direction:column;gap:22px">
+      <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+        <img src="assets/logo/riben-logo-creme.svg" alt="RIBEN Saúde" style="height:36px">
+        <div style="display:flex;flex-wrap:wrap;gap:20px;font-size:14px;color:#cfd9cf">
+          <span style="display:flex;align-items:center;gap:7px"><img src="assets/icons/bege/icon-15.svg" alt="" style="width:16px;height:16px">Rua da Conceição, 15 — Centro, Niterói/RJ, CEP 24020-080</span>
+          <a href="tel:+552135148800" style="display:flex;align-items:center;gap:7px;color:#cfd9cf" style-hover="color:#ef7e18"><img src="assets/icons/bege/icon-55.svg" alt="" style="width:16px;height:16px">(21) 3514-8800</a>
+          <a href="whatsapp://send?phone=5521993318753" style="display:flex;align-items:center;gap:7px;color:#cfd9cf" style-hover="color:#ef7e18"><img src="assets/icons/bege/icon-03.svg" alt="" style="width:16px;height:16px">WhatsApp</a>
+            <span style="display:flex;align-items:center;gap:7px"><img src="assets/icons/bege/icon-28.svg" alt="" style="width:16px;height:16px">Seg a sex 7h30–18h · Sáb 7h30–12h</span>
+        </div>
+      </div>
+      <div style="border-top:1px solid rgba(255,253,238,.14);padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-size:14px">
+        <a href="Home.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Início</a>
+                <a href="A Clinica.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">A clínica</a>
+        <a href="Blog.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Blog</a>
+        <a href="Perguntas Frequentes.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Perguntas frequentes</a>
+        <a href="Contato.dc.html" style="color:#cfd9cf" style-hover="color:#ef7e18">Contato</a>
+        <span style="color:#9db39d;font-size:12px">© 2026 RIBEN Saúde · Feito por <a href="https://agenciafocodigital.com.br/" target="_blank" style="color:#9db39d;text-decoration:underline" style-hover="color:#ef7e18">Agência Foco Digital</a></span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { faqOpen: 0, cat: 'Todos', menuOpen: false, vw: typeof window !== 'undefined' ? window.innerWidth : 1200 };
+
+  componentDidMount() {
+    this.onResize = () => this.setState({ vw: window.innerWidth });
+    window.addEventListener('resize', this.onResize);
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
+
+  renderVals() {
+    const R = (p) => (typeof window !== 'undefined' && window.__resources && window.__resources[p]) || p;
+    const all = [
+      { id: 1, title: 'Antes do exame: o preparo certo faz toda diferença', cat: 'Exames explicados', excerpt: 'Eletroencefalograma, espirometria, mamografia... cada exame tem uma rotina de preparo. Veja o que fazer antes de cada um.', date: '10 de julho de 2026', readTime: '5 min de leitura', href: 'PostModelo.dc.html', photo: R('assets/blog/exames-preparo.jpg') },
+      { id: 2, title: 'Avaliação preventiva: por que fazer check-up antes do sintoma', cat: 'Prevenção / check-up', excerpt: 'Conheça os pacotes de avaliação preventiva da RIBEN Saúde e entenda por que prevenir é sempre mais simples do que tratar.', date: '3 de julho de 2026', readTime: '4 min de leitura', href: 'PostModelo.dc.html', photo: R('assets/blog/checkup-preventivo.jpg') },
+      { id: 3, title: 'Pré-natal: o que esperar em cada trimestre', cat: 'Saúde da mulher', excerpt: 'Do primeiro ultrassom ao parto, entenda os principais exames e consultas de acompanhamento da gestação.', date: '26 de junho de 2026', readTime: '6 min de leitura', href: 'PostModelo.dc.html', photo: R('assets/blog/pre-natal.jpg') },
+      { id: 4, title: 'Quando levar seu filho ao pediatra', cat: 'Saúde infantil', excerpt: 'Consultas de rotina, sinais de alerta e a importância do acompanhamento regular do crescimento da criança.', date: '19 de junho de 2026', readTime: '4 min de leitura', href: 'PostModelo.dc.html', photo: R('assets/blog/pediatria.jpg') },
+      { id: 5, title: 'Pressão alta silenciosa: por que medir regularmente', cat: 'Cardiologia', excerpt: 'MAPA, Holter e eletrocardiograma: entenda como esses exames ajudam a detectar a hipertensão antes que ela cause danos.', date: '12 de junho de 2026', readTime: '5 min de leitura', href: 'PostModelo.dc.html', photo: R('assets/blog/cardiologia.jpg') },
+      { id: 6, title: 'Alimentação e prevenção: o papel da nutrição na sua saúde', cat: 'Nutrição', excerpt: 'Pequenas mudanças na alimentação fazem diferença real na prevenção de doenças metabólicas e cardiovasculares.', date: '5 de junho de 2026', readTime: '4 min de leitura', href: 'PostModelo.dc.html', photo: R('assets/blog/nutricao.jpg') },
+    ];
+    const cats = ['Todos', 'Exames explicados', 'Prevenção / check-up', 'Saúde da mulher', 'Saúde infantil', 'Cardiologia', 'Nutrição'];
+    const filtered = all.filter(p => this.state.cat === 'Todos' || p.cat === this.state.cat);
+    const isMobile = this.state.vw <= 1080;
+    return {
+      isMobile,
+      isDesktop: !isMobile,
+      menuOpen: isMobile && this.state.menuOpen,
+      openMenu: () => this.setState({ menuOpen: true }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      filters: cats.map(c => {
+        const active = this.state.cat === c;
+        return {
+      label: c, on: () => this.setState({ cat: c }), bg: active ? '#1e4c26' : 'transparent', color: active ? '#fffdee' : '#1e4c26', border: active ? '#1e4c26' : '#e4e2d2' };
+      }),
+      posts: filtered.map(p => ({ ...p, imgId: 'blog-cover-' + p.id })),
+    };
+  }
+}
+
+</script>
+</body>
+</html>
